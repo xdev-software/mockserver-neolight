@@ -31,7 +31,6 @@ public class StringBodySerializer extends StdSerializer<StringBody>
 		this.serialiseDefaultValues = serialiseDefaultValues;
 	}
 	
-	@SuppressWarnings("PMD.NPathComplexity")
 	@Override
 	public void serialize(final StringBody value, final JsonGenerator gen, final SerializationContext provider)
 	{

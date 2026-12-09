@@ -31,7 +31,7 @@ public class StringBodyDTOSerializer extends StdSerializer<StringBodyDTO>
 		this.serialiseDefaultValues = serialiseDefaultValues;
 	}
 	
-	@SuppressWarnings({"PMD.CognitiveComplexity", "PMD.NPathComplexity"})
+	@SuppressWarnings("PMD.CognitiveComplexity")
 	@Override
 	public void serialize(final StringBodyDTO value, final JsonGenerator gen, final SerializationContext provider)
 	{

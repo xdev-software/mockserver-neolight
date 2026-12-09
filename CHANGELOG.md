@@ -1,3 +1,6 @@
+# 2.52.4
+* Updated dependencies
+
 # 2.52.3
 * Updated dependencies
 
